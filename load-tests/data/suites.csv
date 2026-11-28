@@ -1,19 +1,12 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
 "K6 Load Test Results:
-- Passed Checks: 1653484
-- Failed Checks: 3450
-- Total HTTP Requests: 552315
+- Passed Checks: 2298847
+- Failed Checks: 2
+- Total HTTP Requests: 766283
 - HTTP Failure Rate: 0.00%
-- Avg Duration: 74.46ms
-- P95 Duration: 209.98ms
+- Avg Duration: 12.94ms
+- P95 Duration: 24.27ms
 
 **Endpoints com Falhas:**
-• GET /posts tempo < 1000ms: 619 falhas (78290 passagens)
-• GET /posts?userId=1 tempo < 1000ms: 723 falhas (78184 passagens)
-• GET /posts/:id tempo < 1000ms: 380 falhas (78527 passagens)
-• POST /posts status 201: 11 falhas (78896 passagens)
-• POST /posts retorna id: 11 falhas (78896 passagens)
-• POST /posts tempo < 1000ms: 390 falhas (78506 passagens)
-• GET /users tempo < 1000ms: 349 falhas (78547 passagens)
-• GET /comments tempo < 1000ms: 374 falhas (78522 passagens)
-• GET /todos tempo < 1000ms: 593 falhas (78300 passagens)","1000","K6 Load Test","","2026-11-28","failed","2026-11-28","","Load Tests","",""
+• GET /posts tempo < 1000ms: 1 falhas (109468 passagens)
+• GET /posts/:id tempo < 1000ms: 1 falhas (109468 passagens)","1000","K6 Load Test","","2026-11-28","failed","2026-11-28","","Load Tests","",""
