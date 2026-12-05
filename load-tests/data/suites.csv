@@ -1,8 +1,8 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
 "K6 Load Test Results:
-- Passed Checks: 2178687
+- Passed Checks: 2109282
 - Failed Checks: 0
-- Total HTTP Requests: 726229
+- Total HTTP Requests: 703094
 - HTTP Failure Rate: 0.00%
-- Avg Duration: 22.16ms
-- P95 Duration: 59.41ms","1000","K6 Load Test","","2026-12-05","passed","2026-12-05","","Load Tests","",""
+- Avg Duration: 26.95ms
+- P95 Duration: 57.45ms","1000","K6 Load Test","","2026-12-05","passed","2026-12-05","","Load Tests","",""
