@@ -1,1 +1,1 @@
-[{"uid":"2a72d07bbb92b461","name":"K6 Load Test","time":{"start":1797342550756,"stop":1797342551756,"duration":1000},"status":"passed","severity":"normal"}]
+[{"uid":"797322927ec3aa99","name":"K6 Load Test","time":{"start":1797409746296,"stop":1797409747296,"duration":1000},"status":"failed","severity":"normal"}]
