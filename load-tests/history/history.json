@@ -1,1 +1,1 @@
-{"k6-load-test":{"statistic":{"failed":1,"broken":0,"skipped":0,"passed":0,"unknown":0,"total":1},"items":[{"uid":"f0b7675ab2f3b52b","status":"failed","statusDetails":"4 endpoint(s) com falhas","time":{"start":1797714106441,"stop":1797714107441,"duration":1000}}]}}
+{"k6-load-test":{"statistic":{"failed":1,"broken":0,"skipped":0,"passed":0,"unknown":0,"total":1},"items":[{"uid":"38803c0f0fb43990","status":"failed","statusDetails":"1 endpoint(s) com falhas","time":{"start":1797801356675,"stop":1797801357675,"duration":1000}}]}}
