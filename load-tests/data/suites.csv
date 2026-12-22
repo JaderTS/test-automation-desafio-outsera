@@ -1,31 +1,11 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
 "K6 Load Test Results:
-- Passed Checks: 1879006
-- Failed Checks: 179
-- Total HTTP Requests: 626403
+- Passed Checks: 2072678
+- Failed Checks: 1
+- Total HTTP Requests: 690893
 - HTTP Failure Rate: 0.00%
-- Avg Duration: 48.74ms
-- P95 Duration: 116.11ms
+- Avg Duration: 30.60ms
+- P95 Duration: 94.02ms
 
 **Endpoints com Falhas:**
-• GET /posts status 200: 1 falhas (89495 passagens)
-• GET /posts tem dados: 1 falhas (89495 passagens)
-• GET /posts tempo < 1000ms: 29 falhas (89466 passagens)
-• GET /posts?userId=1 status 200: 4 falhas (89491 passagens)
-• GET /posts?userId=1 retorna posts do user 1: 4 falhas (89491 passagens)
-• GET /posts?userId=1 tempo < 1000ms: 7 falhas (89484 passagens)
-• GET /posts/:id status 200: 3 falhas (89487 passagens)
-• GET /posts/:id tem id correto: 3 falhas (89487 passagens)
-• GET /posts/:id tempo < 1000ms: 10 falhas (89477 passagens)
-• POST /posts status 201: 2 falhas (89483 passagens)
-• POST /posts retorna id: 2 falhas (89483 passagens)
-• POST /posts tempo < 1000ms: 7 falhas (89476 passagens)
-• GET /users status 200: 3 falhas (89480 passagens)
-• GET /users tem dados: 3 falhas (89480 passagens)
-• GET /users tempo < 1000ms: 8 falhas (89472 passagens)
-• GET /comments status 200: 6 falhas (89474 passagens)
-• GET /comments tem dados: 6 falhas (89474 passagens)
-• GET /comments tempo < 1000ms: 52 falhas (89422 passagens)
-• GET /todos status 200: 5 falhas (89469 passagens)
-• GET /todos tem dados: 5 falhas (89469 passagens)
-• GET /todos tempo < 1000ms: 18 falhas (89451 passagens)","1000","K6 Load Test","","2026-12-22","failed","2026-12-22","","Load Tests","",""
+• GET /posts tempo < 1000ms: 1 falhas (98698 passagens)","1000","K6 Load Test","","2026-12-22","failed","2026-12-22","","Load Tests","",""
